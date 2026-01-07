@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>รักเค้ามั้ยยย 🤔</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <h1>รักเค้ามั้ยยย 🤔</h1>
+        <p>#cute #เกมสตอรี่ไอจี #น่ารัก</p>
+        <button id="start-btn">คลิกเล่นเลย!</button>
+        <div id="answer" style="display:none;"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    background: linear-gradient(135deg, #ff9a9e, #fecfef, #fecfef, #fad0c4);
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+}
+#game-container {
+    max-width: 400px; padding: 40px 20px;
+    background: rgba(255,255,255,0.3); border-radius: 30px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+h1 { font-size: 2.5em; color: #ff1493; margin-bottom: 10px; animation: bounce 1s infinite; }
+@keyframes bounce { 0%, 20%, 50%, 80%, 100% { transform: translateY(0); } 40% { transform: translateY(-10px); } 60% { transform: translateY(-5px); } }
+p { color: #ff69b4; font-size: 1.2em; margin-bottom: 30px; }
+button {
+    padding: 20px 50px; font-size: 1.5em; border: none; border-radius: 50px;
+    background: linear-gradient(45deg, #ff69b4, #ff1493); color: white;
+    cursor: pointer; transition: transform 0.3s;
+}
+button:hover { transform: scale(1.05); }
+#answer {
+    margin-top: 30px; font-size: 2em; color: #ff1493; min-height: 60px;
+}
